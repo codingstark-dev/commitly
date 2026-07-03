@@ -1,0 +1,30 @@
+{
+  "name": "commitly",
+  "version": "0.1.0",
+  "description": "Track billable hours across Claude Code, Codex CLI, and OpenCode, with git commit history as evidence.",
+  "keywords": ["claude-code", "codex", "opencode", "time-tracking", "billing", "hooks"],
+  "license": "MIT",
+  "homepage": "https://commitly.oss.codes",
+  "module": "src/cli.ts",
+  "type": "module",
+  "private": false,
+  "bin": {
+    "commitly": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "dashboard": "bun run src/cli.ts dashboard"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "react": "^19",
+    "react-dom": "^19"
+  }
+}
